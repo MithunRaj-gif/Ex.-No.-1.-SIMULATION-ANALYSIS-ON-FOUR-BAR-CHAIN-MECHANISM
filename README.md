@@ -1,8 +1,8 @@
 # Ex. No.  - SIMULATION ANALYSIS ON FOUR BAR CHAIN MECHANISM
 
-## DATE: 
+## DATE: 05-12-2026
 
-## AIM:
+## AIM: To determine the acceleration of four bar linkages given, input is crank(ω2) and find the angular acceleration of coupler (α3) and rocker(α4).
 
 ###   To determine & simulate the displacement & velocity analysis for the given four bar chain mechanism. 
 
@@ -53,10 +53,12 @@
 
 
 ## Output:
+<img width="980" height="637" alt="image" src="https://github.com/user-attachments/assets/6b9e41c1-f6e1-4e6f-92e1-fcfb7e86bfc6" />
+<img width="983" height="392" alt="image" src="https://github.com/user-attachments/assets/45920839-e8d6-46cb-90f5-c1b099344df2" />
 
 
-### Name:
-### Register Number: 
+### Name:Mithun Raj P
+### Register Number: 2600 6102
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
